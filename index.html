@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(222, 222, 222);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+
+        }
+
+        .login-container {
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, .9);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: rgb(45, 2, 101);
+        }
+
+        .login-container input[type="text"],
+        .login-container input[type="text"]{
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 20px 0;
+            border: 1px solid rgb(50, 255, 9) ;
+            border-radius: 10px;
+        }
+
+        .login-container input[type="submit"]{
+            width: 100%;
+            padding: 12px;
+            background-color: palegreen;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+        }
+        .login-container input[type="submit"]:hover{
+            background-color: green;
+        }
+        .login-container .link{
+            text-align: center;
+        }
+        .login-container .link a{
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form action="">
+            <label for="usna">Username</label>
+            <input type="text" id="usna" placeholder="Enter Your Name" required>
+            <label for="pawa">Passward</label>
+            <input type="text" id="pawa" placeholder="Enter Your Passward" required>
+            <input type="submit" value="login">
+        </form>
+        <div class="link">
+            <p>Don't Have a Account <a href="">Register</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
